@@ -23,7 +23,7 @@ Systems, cloud, and AI infrastructure engineering — building low-overhead serv
 
 | Layer | Core Technologies |
 | :--- | :--- |
-| **Systems & Kernel-Space** | `Rust` · `eBPF` · `C` · `Linux Internals` · `Networking` · `GDB` · `GCC` · `Bash` |
+| **Systems & Kernel-Space** | `Rust` · `eBPF` · `Linux Internals` · `Networking` |
 | **AWS Cloud & Platform** | `AWS` · `Terraform` · `Kubernetes` · `Docker` · `Linux Administration` |
 | **DevOps, SRE & Telemetry** | `GitHub Actions` · `CI/CD` · `Prometheus` · `Grafana` · `Loki` · `Automation` |
 | **AI Infrastructure & Runtime** | `Python` · `FastAPI` · `LangChain` · `LangGraph` · `Inference & Agent Systems` |
