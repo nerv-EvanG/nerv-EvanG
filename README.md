@@ -1,131 +1,48 @@
-# `AYUSH / NERV-EVANG`
+<div align="center">
+  <a href="https://ayushyaduvanshi.me">
+    <img src="./assets/header.svg" alt="Ayush Yaduvanshi — Systems, Cloud & AI Infrastructure" width="100%" />
+  </a>
+</div>
 
 <p align="center">
-<samp>REALITY // SYSTEM // NETWORK</samp>
+  <a href="https://ayushyaduvanshi.me"><img src="https://img.shields.io/badge/DOMAIN-ayushyaduvanshi.me-060709?style=flat-square&labelColor=b81414" alt="Portfolio" /></a>
+  <a href="https://ayushyaduvanshi.me/work"><img src="https://img.shields.io/badge/WORK-System_Archive-060709?style=flat-square&labelColor=161922" alt="Work Archive" /></a>
+  <a href="https://ayushyaduvanshi.me/blog/lfx-mentorship/"><img src="https://img.shields.io/badge/LOGS-Engineering_Notes-060709?style=flat-square&labelColor=161922" alt="Engineering Logs" /></a>
+  <a href="mailto:hello@ayushyaduvanshi.me"><img src="https://img.shields.io/badge/MAIL-hello%40ayushyaduvanshi.me-060709?style=flat-square&labelColor=161922" alt="Email" /></a>
 </p>
 
-<p align="center">
-<samp>────────────────────────────────────────</samp>
-</p>
-
-I build at the boundary between **software and infrastructure** — from Linux internals and upstream kernel work to cloud systems, data platforms, and AI infrastructure.
-
-Currently a **Linux Foundation LFX Linux Kernel Summer 2026 Mentee**, working through the upstream process: investigating real failures, reading C, reproducing bugs, building kernels, validating changes, and sending patches for review.
+Systems, cloud, and AI infrastructure engineering — building low-overhead services, kernel-space telemetry, and automated cloud platforms in **Rust**, **eBPF**, and **AWS**.
 
 ---
 
-## `identity`
+### `01 // EXECUTION STACK`
 
-```text
-name       Ayush Yaduvanshi
-handle     nerv-EvanG
-state      systems in progress
-interest   systems / cloud / data / AI
-```
+<div align="center">
+  <img src="./assets/architecture.svg" alt="Systems, Cloud, SRE, and AI Infrastructure Stack" width="100%" />
+</div>
 
-## `the_stack`
-
-Rather than repeating the same technologies in multiple sections, this is the complete map.
-
-```text
-SYSTEMS
-  Linux · C · GCC · Git · GDB · Bash
-
-CLOUD / PLATFORM
-  AWS · Docker · Kubernetes · Terraform
-  GitHub Actions · CI/CD · infrastructure automation
-
-DATA / OBSERVABILITY
-  SQL · data analytics · Prometheus · Grafana · Loki
-
-AI / APPLICATIONS
-  Python · FastAPI · LangChain · LangGraph
-  AI infrastructure · agents · backend systems
-```
-
-The common thread is **systems thinking**: understanding what is happening underneath the abstraction instead of only learning the interface above it.
+| Layer | Core Technologies |
+| :--- | :--- |
+| **Systems & Kernel-Space** | `Rust` · `eBPF` · `C` · `Linux Internals` · `Networking` · `GDB` · `GCC` · `Bash` |
+| **AWS Cloud & Platform** | `AWS` · `Terraform` · `Kubernetes` · `Docker` · `Linux Administration` |
+| **DevOps, SRE & Telemetry** | `GitHub Actions` · `CI/CD` · `Prometheus` · `Grafana` · `Loki` · `Automation` |
+| **AI Infrastructure & Runtime** | `Python` · `FastAPI` · `LangChain` · `LangGraph` · `Inference & Agent Systems` |
 
 ---
 
-## `current_layer`
+### `02 // CREDENTIALS & RECORD`
 
-### Linux Kernel / LFX Mentorship
-
-Working on upstream Linux kernel development through syzbot-driven investigation and the kernel mailing-list workflow.
-
-```text
-reproduce → understand → patch → build → validate → review
-```
-
-**P01 / USB / sisusbvga**  
-`SUBMITTED · AWAITING REVIEW`
-
-`USB: sisusbvga: avoid initializing device in open`
-
-More: [`Kernel-Project`](https://github.com/nerv-EvanG/Kernel-Project)
+| Year | Verification |
+| :--- | :--- |
+| **2026** | **AWS Certified Solutions Architect – Associate (SAA-C03)** |
+| **2026** | **Linux Foundation LFX Mentee** — Upstream Linux Kernel (Summer 2026) |
+| **2026** | **Linux Foundation Certified** — LFD103 & LFC102 |
+| **2026** | **Microsoft Learn Student Ambassador** |
+| **2023–2027** | **B.Tech in Computer Science & Engineering** |
 
 ---
 
-## `credentials`
+### `03 // ENDPOINTS`
 
-```text
-AWS Certified Solutions Architect – Associate (SAA-C03)
-Microsoft Learn Student Ambassador
-Linux Foundation LFD103 / LFC102
-Linux Foundation LFX Linux Kernel Summer 2026 Mentee
-B.Tech · Computer Science & Engineering
-```
-
----
-
-## `data → cloud → systems → AI`
-
-My interests are deliberately connected rather than isolated:
-
-```text
-                 DATA
-                  │
-                  ▼
-              CLOUD / AWS
-                  │
-          ┌───────┴───────┐
-          ▼               ▼
-      PLATFORM         AI SYSTEMS
-          │               │
-          └───────┬───────┘
-                  ▼
-              LINUX / OS
-                  │
-                  ▼
-               KERNEL
-```
-
-I’m interested in **Linux/systems engineering, cloud and platform engineering, data infrastructure, DevOps/SRE, and AI infrastructure**.
-
----
-
-## `upstream.log`
-
-```text
-[2026] LFX Linux Kernel Summer Mentee
-[2026] P01 → USB / sisusbvga → submitted upstream
-[2026] AWS SAA-C03 → certified
-[2026] Linux Foundation LFD103 / LFC102
-[2026] Microsoft Learn Student Ambassador
-```
-
-`submitted` and `accepted` are intentionally kept as different states.
-
----
-
-## `contact`
-
-```text
-grimstonbusiness@gmail.com
-```
-
-<p align="center">
-<samp>read the source.<br>understand the system.<br>change one thing.<br>send the patch.</samp>
-</p>
-
-<p align="center"><sub>connection established.</sub></p>
+* **Web & Architecture Archive:** [`ayushyaduvanshi.me`](https://ayushyaduvanshi.me)
+* **Direct Contact:** [`hello@ayushyaduvanshi.me`](mailto:hello@ayushyaduvanshi.me)
